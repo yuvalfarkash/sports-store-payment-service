@@ -1,5 +1,7 @@
 # Sports Store Payment Service
 
+> **Part of the [Sports Store platform](https://github.com/yuvalfarkash/sports-store-infrastructure)** — a 9-repo polyrepo microservices project (Terraform/EKS, 5 FastAPI services, React frontend, Helm/GitOps, OIDC CI/CD). See [sports-store-infrastructure](https://github.com/yuvalfarkash/sports-store-infrastructure#readme) for the architecture, or jump to: [frontend](https://github.com/yuvalfarkash/sports-store-frontend) · [gateway](https://github.com/yuvalfarkash/sports-store-gateway) · [auth](https://github.com/yuvalfarkash/sports-store-auth-service) · [catalog](https://github.com/yuvalfarkash/sports-store-catalog-service) · [cart](https://github.com/yuvalfarkash/sports-store-cart-service) · [order](https://github.com/yuvalfarkash/sports-store-order-service) · [payment](https://github.com/yuvalfarkash/sports-store-payment-service) · [deployments](https://github.com/yuvalfarkash/sports-store-deployments) · [local dev](https://github.com/yuvalfarkash/sports-store-local)
+
 FastAPI mock payment service used by checkout. It listens on port `8005`; health is available at `GET /health`.
 
 ## Configuration
